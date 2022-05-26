@@ -88,6 +88,10 @@ npm install
 npm run build
 ```
 
+## Seeders
+
+For Admin Account Seeders Script [Check this out](https://gist.github.com/lakshmansha/bb6f4aa5ffcc364cd1e0c3e1e064d598)
+
 ## License
 
 MIT
